@@ -1,0 +1,15 @@
+ *{
+    margin: 0;
+    padding: 0;
+
+}
+
+.result_form{
+    background-color: red;
+    Color : #fff;
+    padding: 10px ; 
+    text-align : center;
+    transition: all 1s linear;    
+
+}
+
